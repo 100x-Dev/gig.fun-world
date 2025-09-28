@@ -1,33 +1,111 @@
-## Create a Mini App
+# Gig.Fun 🚀
 
-[Mini apps](https://docs.worldcoin.org/mini-apps) enable third-party developers to create native-like applications within World App.
+> **⚠️ Work in Progress**  
+> This project is currently under active development. Some features may be incomplete or subject to change.
 
-This template is a way for you to quickly get started with authentication and examples of some of the trickier commands.
+A decentralized gig economy platform built with Next.js, Supabase, and Worldcoin. Gig.Fun connects service providers with clients in a secure, transparent, and efficient marketplace.
+
+## Features (Planned/In Progress)
+
+- 🔐 World ID & Wallet Authentication
+- 💼 Create and browse gig listings
+- 💰 Secure payments with cryptocurrency
+- ⭐ Rating and review system
+- 🌐 Decentralized identity verification
+- 📱 Mobile-first responsive design
+
+## Tech Stack
+
+- **Frontend**: Next.js 14, React, TypeScript, Tailwind CSS
+- **Authentication**: World ID, NextAuth.js
+- **Database**: Supabase (PostgreSQL)
+- **Styling**: Tailwind CSS, Mini Apps UI Kit
+- **Deployment**: Vercel
+- **Blockchain**: Worldcoin, Ethereum (for payments)
 
 ## Getting Started
 
-1. cp .env.example .env.local
-2. Follow the instructions in the .env.local file
-3. Run `npm run dev`
-4. Run `ngrok http 3000`
-5. Run `npx auth secret` to update the `AUTH_SECRET` in the .env.local file
-6. Add your domain to the `allowedDevOrigins` in the next.config.ts file.
-7. [For Testing] If you're using a proxy like ngrok, you need to update the `AUTH_URL` in the .env.local file to your ngrok url.
-8. Continue to developer.worldcoin.org and make sure your app is connected to the right ngrok url
-9. [Optional] For Verify and Send Transaction to work you need to do some more setup in the dev portal. The steps are outlined in the respective component files.
+1. Clone the repository
+   ```bash
+   git clone https://github.com/100x-Dev/gig.fun-world.git
+   cd gig.fun
+   ```
+
+2. Set up environment variables
+   ```bash
+   cp .env.example .env.local
+   ```
+   Update the values in `.env.local` with your configuration.
+
+3. Install dependencies
+   ```bash
+   npm install
+   ```
+
+4. Run the development server
+   ```bash
+   npm run dev
+   ```
+
+5. For local development with World ID, set up ngrok:
+   ```bash
+   ngrok http 3000
+   ```
+   Update `AUTH_URL` in `.env.local` with your ngrok URL.
+
+6. Generate and set your auth secret:
+   ```bash
+   npx auth secret
+   ```
+   Copy the output to `AUTH_SECRET` in `.env.local`.
+
+7. Update `allowedDevOrigins` in `next.config.ts` with your development domains.
+
+## Project Status
+
+### ✅ Completed
+- Basic authentication flow
+- Create gig form with modern UI
+- Browse gigs page with responsive design
+- Basic gig management
+
+### 🚧 In Progress
+- Payment integration
+- User profiles and ratings
+- Search and filtering
+- Mobile optimizations
+
+### 📅 Planned
+- Smart contract for escrow payments
+- Dispute resolution system
+- Advanced search with geolocation
+- Push notifications
 
 ## Authentication
 
-This starter kit uses [Minikit's](https://github.com/worldcoin/minikit-js) wallet auth to authenticate users, and [next-auth](https://authjs.dev/getting-started) to manage sessions.
+Gig.Fun uses [Minikit's](https://github.com/worldcoin/minikit-js) wallet auth for secure authentication and [NextAuth.js](https://authjs.dev/) for session management.
 
-## UI Library
+## UI/UX
 
-This starter kit uses [Mini Apps UI Kit](https://github.com/worldcoin/mini-apps-ui-kit) to style the app. We recommend using the UI kit to make sure you are compliant with [World App's design system](https://docs.world.org/mini-apps/design/app-guidelines).
+The application uses [Mini Apps UI Kit](https://github.com/worldcoin/mini-apps-ui-kit) to ensure compliance with [World App's design system](https://docs.world.org/mini-apps/design/app-guidelines).
 
-## Eruda
+## Development Tools
 
-[Eruda](https://github.com/liriliri/eruda) is a tool that allows you to inspect the console while building as a mini app. You should disable this in production.
+- [Eruda](https://github.com/liriliri/eruda) - Console inspection tool for mobile debugging (disabled in production)
+- [TypeScript](https://www.typescriptlang.org/) - Type checking
+- [ESLint](https://eslint.org/) - Code linting
+- [Prettier](https://prettier.io/) - Code formatting
 
 ## Contributing
 
-This template was made with help from the amazing [supercorp-ai](https://github.com/supercorp-ai) team.
+We welcome contributions! Please read our [contributing guidelines](CONTRIBUTING.md) before submitting pull requests.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments
+
+- Built with ❤️ by the 100x-Dev team
+- Special thanks to [supercorp-ai](https://github.com/supercorp-ai) for their initial template
+- Powered by [Worldcoin](https://worldcoin.org/) and [Next.js](https://nextjs.org/)
